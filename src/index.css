@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turquoise: #00A8B5;
+  --color-turquoise-light: #00D1E0;
+  --color-turquoise-dark: #007A85;
+  --color-turquoise-soft: #F0FDFF;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.turquoise-gradient {
+  background: linear-gradient(135deg, var(--color-turquoise) 0%, var(--color-turquoise-light) 100%);
+}
